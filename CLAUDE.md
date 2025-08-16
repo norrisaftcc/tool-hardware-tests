@@ -72,3 +72,18 @@ When developing hardware testing tools:
 - Document hardware dependencies and requirements clearly
 - Include safety checks to prevent hardware damage during testing
 - always use gh as you have auth status, use issues and pull requests for good teamwork
+
+## Custom Agents Available
+
+This repository has specialized agents configured for specific tasks:
+
+### linux-hardware-debugger
+Use this agent for:
+- Diagnosing GPU detection issues (e.g., Ollama not using GPU)
+- Troubleshooting hardware performance problems on Linux Mint
+- Debugging CUDA/ROCm issues
+- Running and analyzing system benchmarks
+- Investigating kernel panics or system freezes during AI workloads
+- Resolving driver conflicts and hardware compatibility issues
+
+Example usage: When encountering hardware-related performance issues or system instability, invoke the linux-hardware-debugger agent for specialized diagnostic expertise.
